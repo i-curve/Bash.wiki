@@ -1,0 +1,9 @@
+# 此脚本用于新的vps进行一件安装lnmp  
+
+系统要求:ubuntu系统
+
+# 下载  
+wget https://github.com/i-curve/Bash/blob/master/lnmp.sh
+
+# 运行  
+bash lnmp.sh
