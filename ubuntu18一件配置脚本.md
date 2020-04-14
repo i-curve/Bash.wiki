@@ -6,4 +6,4 @@ wget https://raw.githubusercontent.com/i-curve/Bash/master/Ubuntu18Init.sh
 bash Ubuntu18Init.sh
 
 # 下载并运行
-bash <(curl -L -s -k https://raw.githubusercontent.com/i-curve/Bash/master/Ubuntu18Init.sh)
+bash <(curl -L "https://raw.githubusercontent.com/i-curve/Bash/master/Ubuntu18Init.sh")
