@@ -22,7 +22,7 @@ Welcome to the Bash wiki!
 1. 进入mysql，并选择相应的数据库
 2. desc wp_options;
 ![desc](https://github.com/i-curve/Bash/raw/master/img/desc.png)  
-3. select option_name,option_value from wp_options where option_name='siteurl' or option_name='home';
+3. select option_name,option_value from wp_options where option_name='siteurl' or option_name='home';  
 其中，siteurl和home是表中option_name的值，由于表太多，因此要加上条件显示option_value的值
 4. 样例，在option_value中填入自己对应的值，重启nginx或者apache2即可
 update wp_options set option_value='' where option_name='siteurl' or option_name='home';
