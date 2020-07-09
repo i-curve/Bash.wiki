@@ -6,7 +6,7 @@ Welcome to the Bash wiki!
 2. [虚拟内存管理脚本](https://github.com/i-curve/Bash/wiki/%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86)
 3. [lnmp一件安装脚本](https://github.com/i-curve/Bash/wiki/lnmp%E4%B8%80%E4%BB%B6%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
 4. [trojan一件安装脚本](https://github.com/i-curve/Bash/wiki/Trojan%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
-
+5. [DNS安装脚本](https://github.com/i-curve/Bash/wiki/DNS-%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC)
 ## 疑难解答
 
 安装wordpress的web服务器过了一段时间后发现只有文字,图片等一些列的css文件无法加载
